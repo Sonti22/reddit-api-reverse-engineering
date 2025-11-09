@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# Logs
+*.log
+
+# Output files
+*.json
+*.csv
+
+# Credentials
+.env
+config.ini
+secrets.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
