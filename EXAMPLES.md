@@ -215,7 +215,7 @@ posts = scraper.fetch_all_posts(
 
 ```csv
 id,title,author,score,num_comments,created_utc,url,permalink
-abc123,"Post title",username,1234,56,2025-10-28T12:00:00,https://...,/r/technology/...
+abc123,"Post title",username,1234,56,2025-11-11T12:00:00,https://...,/r/technology/...
 ```
 
 ## Troubleshooting
