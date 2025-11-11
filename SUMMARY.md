@@ -77,7 +77,7 @@ def get_token(client_id, client_secret):
 - **Заголовки:**
   - `X-Ratelimit-Used: 45`
   - `X-Ratelimit-Remaining: 15`
-  - `X-Ratelimit-Reset: 1698504120`
+  - `X-Ratelimit-Reset: 1731326460`
 - **Ответ при превышении:** HTTP 429 + `{"error": "Too Many Requests"}`
 
 #### B. User-Agent Validation

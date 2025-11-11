@@ -63,7 +63,7 @@ curl "https://www.reddit.com/r/technology/hot.json?limit=25"
           "author": "username",
           "score": 1234,
           "num_comments": 56,
-          "created_utc": 1698504000,
+          "created_utc": 1731326400,
           "url": "https://...",
           "selftext": "Post content...",
           "permalink": "/r/technology/comments/abc123/..."
@@ -337,7 +337,7 @@ x-reddit-session: <session_id>
 ```
 X-Ratelimit-Used: 45
 X-Ratelimit-Remaining: 15
-X-Ratelimit-Reset: 1698504120
+X-Ratelimit-Reset: 1731326460
 ```
 
 **Ответ при превышении:**

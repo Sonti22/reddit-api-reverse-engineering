@@ -200,7 +200,7 @@ posts = scraper.fetch_all_posts(
   "author": "username",
   "score": 1234,
   "num_comments": 56,
-  "created_utc": 1698504000,
+  "created_utc": 1731326400,
   "url": "https://example.com/article",
   "permalink": "/r/technology/comments/abc123/...",
   "selftext": "Текст поста (если self-post)",
